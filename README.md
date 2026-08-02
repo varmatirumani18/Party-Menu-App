@@ -660,25 +660,3 @@ https://github.com/varmatirumani18/Party-Menu-App
 https://party-menu-6uq3a8c35-varmatirumani18s-projects.vercel.app/signin
 
 ---
-
-# ⭐ If you like this project
-
-Please consider giving it a ⭐ on GitHub.
-
-It motivates me to build and share more open-source projects.
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License**.
-
----
-
-<div align="center">
-
-### 🍽️ Thank you for visiting the Party Menu Application!
-
-Built with ❤️ using **React**, **Vite**, and **Tailwind CSS**
-
-</div>
